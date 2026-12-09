@@ -1,0 +1,6 @@
+# Native macOS build artifacts
+.demos-build/
+
+# DEMOS VM (hard disk image, configs, extracted readme)
+demos-vm/
+.DS_Store
